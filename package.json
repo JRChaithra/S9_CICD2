@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://JRChaithra.github.io/CICD2",
+ "homepage": "https://JRChaithra.github.io/S9_CICD2",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
